@@ -1,0 +1,11 @@
+customer_id,full_name,email,phone,account_status,signup_date
+CUST-101,Aarav Sharma,aarav.sharma@gmail.com,9876543210,Active,2025-01-12
+CUST-102,Priya Nair,priya.nair@yahoo.com,9823456781,Active,2025-02-03
+CUST-103,Rohan Verma,rohan.v@outlook.com,9911223344,Inactive,2025-02-19
+CUST-104,Sneha Gupta,sneha.gupta@gmail.com,9845012345,Active,2025-03-08
+CUST-105,Vikram Singh,vikram.s@gmail.com,9765432109,Suspended,2025-03-15
+CUST-106,Ananya Iyer,ananya.iyer@gmail.com,9887766554,Active,2025-04-01
+CUST-107,Priya Nair,priya.nair@yahoo.com,9823456781,Active,2025-04-18
+CUST-108,Karan Mehta,karan.mehta@gmail.com,9900112233,Active,2025-05-10
+CUST-109,Neha Joshi,,9812345670,Active,2025-05-22
+CUST-110,Rahul Das,rahul.das@gmail.com,9834567890,Inactive,2025-06-05
